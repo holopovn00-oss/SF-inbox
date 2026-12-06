@@ -1,0 +1,20 @@
+{
+  "name": "sf-inbox-local",
+  "interface": {
+    "displayName": "SF inbox"
+  },
+  "plugins": [
+    {
+      "name": "sf-inbox",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sf-inbox"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+* text eol=lf
+plugin.json -text !eol
+icon.svg -text !eol
+*.zip binary

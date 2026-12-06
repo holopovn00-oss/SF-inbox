@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sf-inbox",
+  "version": "0.1.1",
+  "description": "Фоновая сборка и ревизия материалов специализации GetCourse и Kinescope.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "SF inbox",
+        "shortDescription": "Сбор материалов курсов",
+        "longDescription": "Собирает выбранные уроки SF из GetCourse и Kinescope. Шесть навыков для специализации, файлов, видео, тестов Word, русских VTT и проверки двух HTML-реестров.",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": "Используй SF inbox для сборки материалов выбранных уроков в фоне и проверки двух HTML-реестров.",
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}
